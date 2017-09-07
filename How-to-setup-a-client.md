@@ -1,0 +1,1 @@
+Choose "Network" -> Join Server -> Connect via IP and enter the Server ip. After the files and configuration have exchanged u should automatically be connected to the vpn.
