@@ -1,0 +1,1 @@
+Choose "Network" -> Create. Choose Express Installation. And follow the installation instruction for the network adapter. After a susseccful installation u should automatically be started as the vpn server.
