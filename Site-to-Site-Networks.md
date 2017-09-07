@@ -1,0 +1,1 @@
+This case of vpns are not dircetly supported by this kind of software. It is needed to be configurated at your gateway and or every single computer. This software creates End-to-End VPNs. The same effect, but less efficienty can be reached by using this software and use it at every device in the networks.
